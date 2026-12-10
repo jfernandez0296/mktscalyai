@@ -16,7 +16,7 @@ header { position:absolute; left:80px; right:80px; top:72px; display:flex; justi
 h1 { font-size:98px; font-weight:800; letter-spacing:-.045em; line-height:1.04; margin-top:26px; }
 h1 span { display:block; white-space:nowrap; }
 .offer { position:absolute; left:80px; right:80px; height:250px; display:flex; align-items:center; gap:40px; padding:0 48px; border-radius:28px; background: var(--cream-100); color: var(--navy-900); box-shadow: 0 30px 70px rgba(0,0,0,.4); }
-.off { flex:none; font-size:150px; font-weight:800; letter-spacing:-.06em; line-height:1; background: var(--gradient-brand); -webkit-background-clip:text; background-clip:text; color:transparent; display:flex; align-items:flex-start; }
+.off { flex:none; font-size:82px; font-weight:800; letter-spacing:-.045em; line-height:1.02; background: var(--gradient-brand); -webkit-background-clip:text; background-clip:text; color:transparent; }
 .off small { font-size:30px; letter-spacing:.06em; text-transform:uppercase; margin:18px 0 0 10px; -webkit-text-fill-color: var(--teal-600); }
 .otx b { display:block; font-size:44px; font-weight:800; letter-spacing:-.02em; line-height:1.12; }
 .otx p { margin-top:12px; font-size:30px; font-weight:500; color: var(--slate-700); }

@@ -6,7 +6,7 @@ IMG = os.path.join(HERE, "..", "..", "videos", "scalyai-crm", "assets", "img")
 NAVY, TEAL, CYAN, CREAM, WHITE = "#041B3D", "#007B83", "#47D4D4", "#F0F1E8", "#FFFFFF"
 
 # ── Oferta (editar aquí) ─────────────────────────────────────────────
-OFF = "20%"
+OFF = "Precio<br>especial"
 OFF_TXT = "en tu piloto<br>de 2 semanas"
 BONUS = "+ diagnóstico <b>gratis</b> de tus procesos"
 LIMIT = "Solo hasta el 31 de diciembre"
@@ -56,7 +56,7 @@ def flyer(fid, h):
 <header><div class="logo">{bars(44)}<span>Scaly <em>AI</em></span></div><span class="pill">Promo de diciembre</span></header>
 <div class="blk" style="top:{y(230, 420)}px"><div class="eyebrow">{icon("calendar-check", 28, CYAN, 2.4)}{LIMIT}</div>
 <h1><span>Cierra el año</span><span>con tu negocio</span><span><em>automatizado</em></span></h1></div>
-<div class="offer" style="top:{y(690, 1000)}px"><div class="off">{OFF}<small>dscto.</small></div>
+<div class="offer" style="top:{y(690, 1000)}px"><div class="off">{OFF}</div>
 <div class="otx"><b>{OFF_TXT}</b><p>{BONUS}</p></div></div>
 <div class="chips" style="top:{y(990, 1370)}px">{chips}</div>
 <div class="cta" style="top:{y(1100, 1530)}px"><div class="btn">{wa(46)}{CTA}</div><div class="micro">{MICRO}</div></div>
