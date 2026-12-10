@@ -9,9 +9,9 @@ NAVY, TEAL, CYAN, CREAM, WHITE = "#041B3D", "#007B83", "#47D4D4", "#F0F1E8", "#F
 OFF = "Precio<br>especial"
 OFF_TXT = "en tu piloto<br>de 2 semanas"
 BONUS = "+ diagnóstico <b>gratis</b> de tus procesos"
-LIMIT = "Solo hasta el 31 de diciembre"
+LIMIT = "Elegiremos solo 10 negocios"
 CTA = "Reserva tu cupo por WhatsApp"
-MICRO = "Cupos limitados · scalyai.dev"
+MICRO = "Hasta el 31 de diciembre · scalyai.dev"
 
 def icon(name, size, color=TEAL, sw=2):
     src = open(os.path.join(IMG, f"icon-{name}.svg")).read()

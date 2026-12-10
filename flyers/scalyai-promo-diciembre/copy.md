@@ -1,6 +1,6 @@
 # Copy — Flyer promo de diciembre
 
-> Condiciones de la promo por confirmar: precio especial en el piloto de 2 semanas + diagnóstico gratis, hasta el 31 de diciembre, cupos limitados.
+> Condiciones de la promo por confirmar: precio especial en el piloto de 2 semanas + diagnóstico gratis, hasta el 31 de diciembre, solo 10 negocios.
 
 ## Instagram (feed, flyer-4x5.png)
 
@@ -14,14 +14,14 @@ Este diciembre tu piloto de 2 semanas tiene precio especial, y además revisamos
 
 Empiezas enero con menos trabajo manual y más tiempo para vender.
 
-📅 Solo hasta el 31 de diciembre · cupos limitados
+📅 Elegiremos solo 10 negocios antes de cerrar el año (hasta el 31 de diciembre)
 👉 Escríbenos por WhatsApp o entra a scalyai.dev
 
 #automatizacion #inteligenciaartificial #pymes #productividad #scalyai
 
 ## Instagram (historia, flyer-9x16.png)
 
-Sticker de enlace: scalyai.dev · Texto: "Precio especial en tu piloto hasta el 31/12 🎁"
+Sticker de enlace: scalyai.dev · Texto: "Solo 10 negocios: precio especial en tu piloto hasta el 31/12 🎁"
 
 ## LinkedIn (página Scaly AI, flyer-4x5.png)
 
@@ -39,7 +39,7 @@ En ese piloto podemos trabajar en:
 
 En dos semanas ves resultados reales, antes de comprometerte con un proyecto grande.
 
-📅 Válido hasta el 31 de diciembre · cupos limitados
+📅 Elegiremos solo 10 negocios antes del 31 de diciembre
 👉 Escríbenos por mensaje o en scalyai.dev
 
 #automatizacion #inteligenciaartificial #pymes #transformaciondigital #productividad
@@ -48,5 +48,5 @@ En dos semanas ves resultados reales, antes de comprometerte con un proyecto gra
 
 🎁 *Promo de diciembre en Scaly AI*
 *Precio especial* en tu piloto de 2 semanas + diagnóstico *gratis* de tus procesos.
-Solo hasta el 31/12 · cupos limitados.
+Solo elegiremos *10 negocios* antes del 31/12.
 Respóndeme este estado y te cuento 🙌
