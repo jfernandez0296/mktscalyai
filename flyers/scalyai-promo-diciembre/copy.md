@@ -1,12 +1,12 @@
 # Copy — Flyer promo de diciembre
 
-> Condiciones de la promo por confirmar: precio especial en el piloto de 2 semanas + diagnóstico gratis, hasta el 31 de diciembre, solo 10 negocios.
+> Condiciones de la promo por confirmar: elegimos 10 negocios para un piloto de 2 semanas + diagnóstico gratis, hasta el 31 de diciembre. Sin precio especial ni descuento.
 
 ## Instagram (feed, flyer-4x5.png)
 
 🎁 Cierra el año con tu negocio automatizado.
 
-Este diciembre tu piloto de 2 semanas tiene precio especial, y además revisamos tus procesos gratis para encontrar qué conviene automatizar primero.
+Antes de que termine el año vamos a elegir 10 negocios para hacer con ellos un piloto de 2 semanas. Y a cada uno le revisamos sus procesos gratis para encontrar qué conviene automatizar primero.
 
 🤖 Chatbots con IA que atienden 24/7
 ⚡ Automatizaciones para reportes, cotizaciones y seguimientos
@@ -14,23 +14,23 @@ Este diciembre tu piloto de 2 semanas tiene precio especial, y además revisamos
 
 Empiezas enero con menos trabajo manual y más tiempo para vender.
 
-📅 Elegiremos solo 10 negocios antes de cerrar el año (hasta el 31 de diciembre)
-👉 Escríbenos por WhatsApp o entra a scalyai.dev
+📅 Solo hasta el 31 de diciembre
+👉 Postula por WhatsApp o entra a scalyai.dev
 
 #automatizacion #inteligenciaartificial #pymes #productividad #scalyai
 
 ## Instagram (historia, flyer-9x16.png)
 
-Sticker de enlace: scalyai.dev · Texto: "Solo 10 negocios: precio especial en tu piloto hasta el 31/12 🎁"
+Sticker de enlace: scalyai.dev · Texto: "Elegiremos 10 negocios antes del 31/12 🎁 ¿Será el tuyo?"
 
 ## LinkedIn (página Scaly AI, flyer-4x5.png)
 
 ¿Tu equipo va a cerrar el año copiando datos entre Excel, correos y WhatsApp? 🎄
 
-Este diciembre lanzamos una promoción para empresas que quieren empezar 2027 con procesos más simples:
+Antes de cerrar el año vamos a elegir 10 negocios que quieran empezar 2027 con procesos más simples:
 
-🎁 Precio especial en el piloto de 2 semanas
-🔍 Diagnóstico gratis de tus procesos, para saber qué automatizar primero
+🎯 Un piloto de 2 semanas para automatizar lo que más tiempo les quita
+🔍 Diagnóstico gratis de sus procesos, para saber qué automatizar primero
 
 En ese piloto podemos trabajar en:
 1️⃣ Un chatbot con IA que atienda a tus clientes por WhatsApp
@@ -39,14 +39,13 @@ En ese piloto podemos trabajar en:
 
 En dos semanas ves resultados reales, antes de comprometerte con un proyecto grande.
 
-📅 Elegiremos solo 10 negocios antes del 31 de diciembre
-👉 Escríbenos por mensaje o en scalyai.dev
+📅 Solo hasta el 31 de diciembre
+👉 Postula por mensaje o en scalyai.dev
 
 #automatizacion #inteligenciaartificial #pymes #transformaciondigital #productividad
 
 ## WhatsApp (estado con flyer-9x16.png)
 
 🎁 *Promo de diciembre en Scaly AI*
-*Precio especial* en tu piloto de 2 semanas + diagnóstico *gratis* de tus procesos.
-Solo elegiremos *10 negocios* antes del 31/12.
-Respóndeme este estado y te cuento 🙌
+Antes del 31/12 elegiremos *10 negocios* para un piloto de 2 semanas + diagnóstico *gratis* de sus procesos.
+¿Quieres que el tuyo sea uno? Respóndeme este estado 🙌

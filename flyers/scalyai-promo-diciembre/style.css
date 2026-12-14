@@ -17,7 +17,9 @@ h1 { font-size:98px; font-weight:800; letter-spacing:-.045em; line-height:1.04; 
 h1 span { display:block; white-space:nowrap; }
 .offer { position:absolute; left:80px; right:80px; height:250px; display:flex; align-items:center; gap:40px; padding:0 48px; border-radius:28px; background: var(--cream-100); color: var(--navy-900); box-shadow: 0 30px 70px rgba(0,0,0,.4); }
 .off { flex:none; font-size:82px; font-weight:800; letter-spacing:-.045em; line-height:1.02; background: var(--gradient-brand); -webkit-background-clip:text; background-clip:text; color:transparent; }
-.off small { font-size:30px; letter-spacing:.06em; text-transform:uppercase; margin:18px 0 0 10px; -webkit-text-fill-color: var(--teal-600); }
+.off { display:flex; flex-direction:column; align-items:flex-start; }
+.off .n { font-size:150px; letter-spacing:-.06em; line-height:.9; }
+.off .w { font-size:34px; letter-spacing:.1em; text-transform:uppercase; line-height:1; margin-top:8px; -webkit-text-fill-color: var(--teal-600); }
 .otx b { display:block; font-size:44px; font-weight:800; letter-spacing:-.02em; line-height:1.12; }
 .otx p { margin-top:12px; font-size:30px; font-weight:500; color: var(--slate-700); }
 .otx p b { display:inline; font-size:inherit; color: var(--teal-600); }

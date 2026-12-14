@@ -6,12 +6,12 @@ IMG = os.path.join(HERE, "..", "..", "videos", "scalyai-crm", "assets", "img")
 NAVY, TEAL, CYAN, CREAM, WHITE = "#041B3D", "#007B83", "#47D4D4", "#F0F1E8", "#FFFFFF"
 
 # ── Oferta (editar aquí) ─────────────────────────────────────────────
-OFF = "Precio<br>especial"
-OFF_TXT = "en tu piloto<br>de 2 semanas"
+OFF = '<span class="n">10</span><span class="w">negocios</span>'
+OFF_TXT = "elegidos para su<br>piloto de 2 semanas"
 BONUS = "+ diagnóstico <b>gratis</b> de tus procesos"
-LIMIT = "Elegiremos solo 10 negocios"
+LIMIT = "Solo hasta el 31 de diciembre"
 CTA = "Reserva tu cupo por WhatsApp"
-MICRO = "Hasta el 31 de diciembre · scalyai.dev"
+MICRO = "Postula antes de cerrar el año · scalyai.dev"
 
 def icon(name, size, color=TEAL, sw=2):
     src = open(os.path.join(IMG, f"icon-{name}.svg")).read()
