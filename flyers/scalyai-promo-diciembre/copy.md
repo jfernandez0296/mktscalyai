@@ -55,7 +55,7 @@ Antes del 31/12 elegiremos *10 negocios* para un piloto de 2 semanas + diagnóst
 
 ## Presentación de Jaime (mensaje aparte, antes o después del flyer)
 
-> Reemplazar [LINKEDIN] por la URL del perfil de LinkedIn de Jaime.
+> Reemplazar https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/ por la URL del perfil de LinkedIn de Jaime.
 
 ### WhatsApp (mensaje directo o estado)
 
@@ -64,10 +64,10 @@ Ayudamos a negocios a ahorrar horas de trabajo manual con chatbots con IA, autom
 
 Este diciembre vamos a elegir *10 negocios* para hacer con ellos un piloto de 2 semanas, con diagnóstico *gratis* de sus procesos. Si quieres que el tuyo sea uno, postula aquí 👉 https://tally.so/r/xVQQEy
 
-Y si quieres conocerme un poco más, este es mi LinkedIn: [LINKEDIN]
+Y si quieres conocerme un poco más, este es mi LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 
 ### Instagram / LinkedIn (texto corto para acompañar la publicación)
 
 Soy Jaime Alejandro Fernández Chávez, de Scaly AI 👋
 Antes de cerrar el año vamos a elegir 10 negocios para automatizar juntos lo que más tiempo les quita.
-Conóceme en LinkedIn: [LINKEDIN]
+Conóceme en LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
