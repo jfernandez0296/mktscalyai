@@ -86,3 +86,18 @@ Si quieres conocerme más:
 🌐 scalyai.dev
 👤 jaimefernandezchavez.com
 💼 LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
+
+### Grupo de WhatsApp (presentación al entrar)
+
+¡Hola a todos! 👋 Gracias por recibirme en el grupo.
+
+Soy *Jaime Fernández Chávez*, de Lima 🇵🇪. Estuve varios años en startups como Manzana Verde, TiendaDa y Balam, y hoy estoy con *Scaly AI*, donde ayudamos a negocios a ahorrarse trabajo manual con chatbots con IA y automatizaciones.
+
+Me encanta conversar de tecnología, emprendimiento y cómo hacerle la vida más fácil a los equipos, así que si en algún momento tienen dudas sobre IA o quieren intercambiar ideas, aquí estoy para lo que necesiten 🙌
+
+Les dejo por dónde encontrarme:
+🌐 https://scalyai.dev
+👤 https://jaimefernandezchavez.com
+💼 https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
+
+¡Un gusto, y a seguir sumando juntos! 😊
