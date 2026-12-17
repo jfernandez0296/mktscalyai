@@ -65,7 +65,10 @@ Llevo años en el mundo de las startups: trabajé en Operaciones y Growth en *Ma
 
 Hoy lidero en Scaly AI el desarrollo de soluciones digitales: chatbots con IA, automatizaciones y sistemas a medida para que los negocios crezcan sin cargar más trabajo.
 
-Si quieres conocerme más, este es mi LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
+Si quieres conocerme más:
+🌐 Scaly AI: https://scalyai.dev
+👤 Mi página: [PAGINA_PERSONAL]
+💼 LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 
 ### Instagram / LinkedIn (texto para acompañar la publicación)
 
@@ -75,4 +78,6 @@ Pasé por startups como Manzana Verde, TiendaDa y Balam, trabajando en Operacion
 
 Por eso hoy lidero en Scaly AI el desarrollo de chatbots con IA, automatizaciones y sistemas a medida.
 
-Conóceme en LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
+🌐 scalyai.dev
+👤 Mi página: [PAGINA_PERSONAL]
+💼 LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
