@@ -53,7 +53,7 @@ En dos semanas ves resultados reales, antes de comprometerte con un proyecto gra
 Antes del 31/12 elegiremos *10 negocios* para un piloto de 2 semanas + diagnóstico *gratis* de sus procesos.
 ¿Quieres que el tuyo sea uno? Postula aquí 👉 https://tally.so/r/xVQQEy
 
-## Presentación de Jaime (mensaje aparte, antes o después del flyer)
+## Presentación de Jaime (mensaje aparte, independiente de la promo)
 
 > Datos tomados de la página personal de Jaime en Notion ("¡Hola, soy Jaime Fernández Chávez!", mayo 2025).
 
@@ -65,8 +65,6 @@ Llevo años en el mundo de las startups: trabajé en Operaciones y Growth en *Ma
 
 Hoy lidero en Scaly AI el desarrollo de soluciones digitales: chatbots con IA, automatizaciones y sistemas a medida para que los negocios crezcan sin cargar más trabajo.
 
-Este diciembre vamos a elegir *10 negocios* para hacer con ellos un piloto de 2 semanas, con diagnóstico *gratis* de sus procesos. Si quieres que el tuyo sea uno, postula aquí 👉 https://tally.so/r/xVQQEy
-
 Si quieres conocerme más, este es mi LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 
 ### Instagram / LinkedIn (texto para acompañar la publicación)
@@ -77,5 +75,4 @@ Pasé por startups como Manzana Verde, TiendaDa y Balam, trabajando en Operacion
 
 Por eso hoy lidero en Scaly AI el desarrollo de chatbots con IA, automatizaciones y sistemas a medida.
 
-Antes de cerrar el año vamos a elegir 10 negocios para automatizar juntos lo que más tiempo les quita.
 Conóceme en LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
