@@ -3,7 +3,7 @@
 > Formulario de postulación (Tally): https://tally.so/r/xVQQEy
 > En la bio de Instagram poner este mismo enlace.
 >
-> Condiciones de la promo por confirmar: elegimos 10 negocios para un piloto de 2 semanas + diagnóstico gratis, hasta el 31 de diciembre. Sin precio especial ni descuento.
+> Condiciones de la promo (confirmadas): elegimos 10 negocios para un piloto de 2 semanas + diagnóstico gratis, hasta el 31 de diciembre. Sin precio especial ni descuento.
 
 ## Instagram (feed, flyer-4x5.png)
 
