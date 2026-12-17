@@ -55,17 +55,27 @@ Antes del 31/12 elegiremos *10 negocios* para un piloto de 2 semanas + diagnóst
 
 ## Presentación de Jaime (mensaje aparte, antes o después del flyer)
 
+> Datos tomados de la página personal de Jaime en Notion ("¡Hola, soy Jaime Fernández Chávez!", mayo 2025).
+
 ### WhatsApp (mensaje directo o estado)
 
 ¡Hola! 👋 Soy *Jaime Alejandro Fernández Chávez*, de *Scaly AI*.
-Ayudamos a negocios a ahorrar horas de trabajo manual con chatbots con IA, automatizaciones y sistemas a medida.
+
+Llevo años en el mundo de las startups: trabajé en Operaciones y Growth en *Manzana Verde*, *TiendaDa* y *Balam*. Ahí vi de cerca cuánto tiempo pierde un equipo en tareas manuales que se pueden automatizar.
+
+Hoy lidero en Scaly AI el desarrollo de soluciones digitales: chatbots con IA, automatizaciones y sistemas a medida para que los negocios crezcan sin cargar más trabajo.
 
 Este diciembre vamos a elegir *10 negocios* para hacer con ellos un piloto de 2 semanas, con diagnóstico *gratis* de sus procesos. Si quieres que el tuyo sea uno, postula aquí 👉 https://tally.so/r/xVQQEy
 
-Y si quieres conocerme un poco más, este es mi LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
+Si quieres conocerme más, este es mi LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 
-### Instagram / LinkedIn (texto corto para acompañar la publicación)
+### Instagram / LinkedIn (texto para acompañar la publicación)
 
 Soy Jaime Alejandro Fernández Chávez, de Scaly AI 👋
+
+Pasé por startups como Manzana Verde, TiendaDa y Balam, trabajando en Operaciones y Growth. Ahí aprendí que lo que frena a un negocio casi nunca son las ganas: es el tiempo que se va en copiar datos, responder lo mismo y armar reportes a mano.
+
+Por eso hoy lidero en Scaly AI el desarrollo de chatbots con IA, automatizaciones y sistemas a medida.
+
 Antes de cerrar el año vamos a elegir 10 negocios para automatizar juntos lo que más tiempo les quita.
 Conóceme en LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
