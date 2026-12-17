@@ -52,3 +52,22 @@ En dos semanas ves resultados reales, antes de comprometerte con un proyecto gra
 🎁 *Promo de diciembre en Scaly AI*
 Antes del 31/12 elegiremos *10 negocios* para un piloto de 2 semanas + diagnóstico *gratis* de sus procesos.
 ¿Quieres que el tuyo sea uno? Postula aquí 👉 https://tally.so/r/xVQQEy
+
+## Presentación de Jaime (mensaje aparte, antes o después del flyer)
+
+> Reemplazar [LINKEDIN] por la URL del perfil de LinkedIn de Jaime.
+
+### WhatsApp (mensaje directo o estado)
+
+¡Hola! 👋 Soy *Jaime Alejandro Fernández Chávez*, de *Scaly AI*.
+Ayudamos a negocios a ahorrar horas de trabajo manual con chatbots con IA, automatizaciones y sistemas a medida.
+
+Este diciembre vamos a elegir *10 negocios* para hacer con ellos un piloto de 2 semanas, con diagnóstico *gratis* de sus procesos. Si quieres que el tuyo sea uno, postula aquí 👉 https://tally.so/r/xVQQEy
+
+Y si quieres conocerme un poco más, este es mi LinkedIn: [LINKEDIN]
+
+### Instagram / LinkedIn (texto corto para acompañar la publicación)
+
+Soy Jaime Alejandro Fernández Chávez, de Scaly AI 👋
+Antes de cerrar el año vamos a elegir 10 negocios para automatizar juntos lo que más tiempo les quita.
+Conóceme en LinkedIn: [LINKEDIN]
