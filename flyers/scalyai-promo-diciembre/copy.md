@@ -55,8 +55,6 @@ Antes del 31/12 elegiremos *10 negocios* para un piloto de 2 semanas + diagnóst
 
 ## Presentación de Jaime (mensaje aparte, antes o después del flyer)
 
-> Reemplazar https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/ por la URL del perfil de LinkedIn de Jaime.
-
 ### WhatsApp (mensaje directo o estado)
 
 ¡Hola! 👋 Soy *Jaime Alejandro Fernández Chávez*, de *Scaly AI*.
