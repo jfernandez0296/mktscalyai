@@ -59,25 +59,28 @@ Antes del 31/12 elegiremos *10 negocios* para un piloto de 2 semanas + diagnóst
 
 ### WhatsApp (mensaje directo o estado)
 
-¡Hola! 👋 Soy *Jaime Alejandro Fernández Chávez*, de *Scaly AI*.
+¡Hola! 👋 Soy *Jaime Fernández Chávez*, de *Scaly AI*.
 
-Llevo años en el mundo de las startups: trabajé en Operaciones y Growth en *Manzana Verde*, *TiendaDa* y *Balam*. Ahí vi de cerca cuánto tiempo pierde un equipo en tareas manuales que se pueden automatizar.
+Te cuento rápido: estuve varios años metido en startups como *Manzana Verde*, *TiendaDa* y *Balam*, viendo operaciones y growth. Y ahí me di cuenta de algo: los equipos se pasan horas haciendo a mano cosas que una máquina puede hacer sola 😅
 
-Hoy lidero en Scaly AI el desarrollo de soluciones digitales: chatbots con IA, automatizaciones y sistemas a medida para que los negocios crezcan sin cargar más trabajo.
+Por eso ahora, en Scaly AI, armo chatbots con IA, automatizaciones y sistemas a medida para que los negocios dejen de perder tiempo y se enfoquen en vender.
 
-Si quieres conocerme más:
+Si quieres chismear un poco más de lo que hago 👇
 🌐 Scaly AI: https://scalyai.dev
 👤 Mi página: https://jaimefernandezchavez.com
 💼 LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 
+Cualquier cosa, me escribes nomás 🙌
+
 ### Instagram / LinkedIn (texto para acompañar la publicación)
 
-Soy Jaime Alejandro Fernández Chávez, de Scaly AI 👋
+¡Hola! Soy Jaime, de Scaly AI 👋
 
-Pasé por startups como Manzana Verde, TiendaDa y Balam, trabajando en Operaciones y Growth. Ahí aprendí que lo que frena a un negocio casi nunca son las ganas: es el tiempo que se va en copiar datos, responder lo mismo y armar reportes a mano.
+Pasé un buen tiempo en startups como Manzana Verde, TiendaDa y Balam, viendo operaciones y growth. Y si algo aprendí es que a los negocios no les faltan ganas: les falta tiempo, porque se les va copiando datos, respondiendo lo mismo mil veces y armando reportes a mano.
 
-Por eso hoy lidero en Scaly AI el desarrollo de chatbots con IA, automatizaciones y sistemas a medida.
+Así que eso hago ahora: chatbots con IA, automatizaciones y sistemas a medida para que ese tiempo vuelva a tu equipo.
 
+Si quieres conocerme más:
 🌐 scalyai.dev
-👤 Mi página: https://jaimefernandezchavez.com
+👤 jaimefernandezchavez.com
 💼 LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
