@@ -66,9 +66,9 @@ Te cuento rápido: estuve varios años metido en startups como *Manzana Verde*, 
 Por eso ahora, en Scaly AI, armo chatbots con IA, automatizaciones y sistemas a medida para que los negocios dejen de perder tiempo y se enfoquen en vender.
 
 Si te da curiosidad lo que hago, aquí me encuentras 👇
+💼 LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 🌐 Scaly AI: https://scalyai.dev
 👤 Mi página: https://jaimefernandezchavez.com
-💼 LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 
 ¿Y tú a qué te dedicas? Me encantaría conocer tu negocio, escríbeme nomás cuando quieras 😊
 
@@ -83,9 +83,9 @@ Así que eso hago ahora: chatbots con IA, automatizaciones y sistemas a medida p
 ¿Y a ti qué tarea te quita más tiempo en el día? Cuéntame en los comentarios, te leo 👇
 
 Si quieres conocerme más:
+💼 LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 🌐 scalyai.dev
 👤 jaimefernandezchavez.com
-💼 LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 
 ### Grupo de WhatsApp (presentación al entrar)
 
@@ -96,8 +96,8 @@ Soy *Jaime Fernández Chávez*, de Lima 🇵🇪. Estuve varios años en startup
 Me encanta conversar de tecnología, emprendimiento y cómo hacerle la vida más fácil a los equipos, así que si en algún momento tienen dudas sobre IA o quieren intercambiar ideas, aquí estoy para lo que necesiten 🙌
 
 Les dejo por dónde encontrarme:
+💼 https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 🌐 https://scalyai.dev
 👤 https://jaimefernandezchavez.com
-💼 https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 
 ¡Un gusto, y a seguir sumando juntos! 😊
