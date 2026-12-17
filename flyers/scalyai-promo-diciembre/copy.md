@@ -65,12 +65,12 @@ Te cuento rápido: estuve varios años metido en startups como *Manzana Verde*, 
 
 Por eso ahora, en Scaly AI, armo chatbots con IA, automatizaciones y sistemas a medida para que los negocios dejen de perder tiempo y se enfoquen en vender.
 
-Si quieres chismear un poco más de lo que hago 👇
+Si te da curiosidad lo que hago, aquí me encuentras 👇
 🌐 Scaly AI: https://scalyai.dev
 👤 Mi página: https://jaimefernandezchavez.com
 💼 LinkedIn: https://www.linkedin.com/in/jaime-fern%C3%A1ndez-chavez/
 
-Cualquier cosa, me escribes nomás 🙌
+¿Y tú a qué te dedicas? Me encantaría conocer tu negocio, escríbeme nomás cuando quieras 😊
 
 ### Instagram / LinkedIn (texto para acompañar la publicación)
 
@@ -79,6 +79,8 @@ Cualquier cosa, me escribes nomás 🙌
 Pasé un buen tiempo en startups como Manzana Verde, TiendaDa y Balam, viendo operaciones y growth. Y si algo aprendí es que a los negocios no les faltan ganas: les falta tiempo, porque se les va copiando datos, respondiendo lo mismo mil veces y armando reportes a mano.
 
 Así que eso hago ahora: chatbots con IA, automatizaciones y sistemas a medida para que ese tiempo vuelva a tu equipo.
+
+¿Y a ti qué tarea te quita más tiempo en el día? Cuéntame en los comentarios, te leo 👇
 
 Si quieres conocerme más:
 🌐 scalyai.dev
