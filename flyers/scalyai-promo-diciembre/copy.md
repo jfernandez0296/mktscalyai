@@ -1,6 +1,6 @@
 # Copy — Flyer promo de diciembre
 
-> Formulario de postulación (Tally): https://tally.so/r/xVQQEy
+> Formulario de postulación (Tally): https://tally.so/r/vXB0G8
 > En la bio de Instagram poner este mismo enlace.
 >
 > Condiciones de la promo (confirmadas): elegimos 10 negocios para un piloto de 2 semanas + diagnóstico gratis, hasta el 31 de diciembre. Sin precio especial ni descuento.
@@ -24,7 +24,7 @@ Empiezas enero con menos trabajo manual y más tiempo para vender.
 
 ## Instagram (historia, flyer-9x16.png)
 
-Sticker de enlace: https://tally.so/r/xVQQEy (texto del sticker: "Postula aquí") · Texto: "Elegiremos 10 negocios antes del 31/12 🎁 ¿Será el tuyo?"
+Sticker de enlace: https://tally.so/r/vXB0G8 (texto del sticker: "Postula aquí") · Texto: "Elegiremos 10 negocios antes del 31/12 🎁 ¿Será el tuyo?"
 
 ## LinkedIn (página Scaly AI, flyer-4x5.png)
 
@@ -43,7 +43,7 @@ En ese piloto podemos trabajar en:
 En dos semanas ves resultados reales, antes de comprometerte con un proyecto grande.
 
 📅 Solo hasta el 31 de diciembre
-👉 Postula aquí (te toma 2 minutos): https://tally.so/r/xVQQEy
+👉 Postula aquí (te toma 2 minutos): https://tally.so/r/vXB0G8
 
 #automatizacion #inteligenciaartificial #pymes #transformaciondigital #productividad
 
@@ -51,7 +51,7 @@ En dos semanas ves resultados reales, antes de comprometerte con un proyecto gra
 
 🎁 *Promo de diciembre en Scaly AI*
 Antes del 31/12 elegiremos *10 negocios* para un piloto de 2 semanas + diagnóstico *gratis* de sus procesos.
-¿Quieres que el tuyo sea uno? Postula aquí 👉 https://tally.so/r/xVQQEy
+¿Quieres que el tuyo sea uno? Postula aquí 👉 https://tally.so/r/vXB0G8
 
 ## Presentación de Jaime (mensaje aparte, independiente de la promo)
 
